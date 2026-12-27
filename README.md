@@ -24,6 +24,12 @@ class Gaurav:
     def motto(self):
         return "Building the future with code and AI"
 ```
+## 🏆 Highlights
+
+- 🎓 B.Tech CSE, K.R. Mangalam University (CGPA 8.5)
+- ☁️ Microsoft Certified: Azure Fundamentals (AZ-900)
+- 🧩 70+ LeetCode problems
+- 💼 Open to software development and AI internships
 
 ## 🚀 Featured Projects
 
