@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" role="img" aria-label="Upload your resume, then Get tailored questions, then Answer on camera, then Get scores and feedback, then Review with the AI coach">
+<style>text{font:600 18px Segoe UI,Arial,sans-serif}line{stroke-dasharray:6 6;animation:f 1.5s linear infinite}@keyframes f{to{stroke-dashoffset:-24}}@media(prefers-reduced-motion:reduce){line{animation:none}}</style>
+<rect x="60" y="2" width="360" height="52" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/><text x="240" y="34" text-anchor="middle" fill="#0f172a">Upload your resume</text>
+<line x1="240" y1="54" x2="240" y2="78" stroke="#7c3aed" stroke-width="3"/>
+<rect x="60" y="78" width="360" height="52" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/><text x="240" y="110" text-anchor="middle" fill="#0f172a">Get tailored questions</text>
+<line x1="240" y1="130" x2="240" y2="154" stroke="#7c3aed" stroke-width="3"/>
+<rect x="60" y="154" width="360" height="52" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/><text x="240" y="186" text-anchor="middle" fill="#0f172a">Answer on camera</text>
+<line x1="240" y1="206" x2="240" y2="230" stroke="#7c3aed" stroke-width="3"/>
+<rect x="60" y="230" width="360" height="52" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/><text x="240" y="262" text-anchor="middle" fill="#0f172a">Get scores and feedback</text>
+<line x1="240" y1="282" x2="240" y2="306" stroke="#7c3aed" stroke-width="3"/>
+<rect x="60" y="306" width="360" height="52" rx="12" fill="#f8fafc" stroke="#7c3aed" stroke-width="2"/><text x="240" y="338" text-anchor="middle" fill="#0f172a">Review with the AI coach</text>
+</svg>
