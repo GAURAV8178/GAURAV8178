@@ -9,7 +9,17 @@
 
 </div>
 
-I’m a B.Tech CSE student at K.R. Mangalam University (CGPA 8.5), **open to software development and AI internships**. Microsoft Certified: Azure Fundamentals (AZ-900) · 70+ LeetCode problems.
+<div align="center">
+
+### 🚀 Open to Software Development and AI Internships
+
+**B.Tech CSE student building AI models and the full stack apps around them**
+
+<img src="https://img.shields.io/badge/K.R._Mangalam_University-CGPA_8.5-a78bfa?style=for-the-badge" alt="K.R. Mangalam University, CGPA 8.5">
+<img src="https://img.shields.io/badge/Microsoft_Certified-AZ--900-22d3ee?style=for-the-badge" alt="Microsoft Certified: Azure Fundamentals (AZ-900)">
+<img src="https://img.shields.io/badge/LeetCode-70%2B_solved-f472b6?style=for-the-badge" alt="70+ LeetCode problems solved">
+
+</div>
 
 ## 🚀 Featured Projects
 
