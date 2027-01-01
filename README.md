@@ -54,7 +54,7 @@ Practice interviews built around your own resume. Upload it, answer tailored que
 
 **Built with:** Next.js · React · TypeScript · FastAPI · Python · Supabase · pgvector · Gemini · OpenCV · MediaPipe
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mockstar-dark.svg"><img src="./assets/mockstar-light.svg" width="380" alt="MOCKSTAR flow: resume, questions, camera, scores, coach"></picture></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mockstar-dark.svg"><img src="./assets/mockstar-light.svg" width="350" alt="MOCKSTAR flow: resume, questions, camera, scores, coach"></picture></div>
 
 ### [📈 NeuroTrade AI: Stock Sentiment Dashboard](https://github.com/GAURAV8178/NueroTrade-AI)
 
@@ -64,9 +64,9 @@ A dashboard that brings recent prices and news sentiment together. Search a stoc
 
 **My role (team project):** backend work, including LSTM model training and data fetching
 
-<div align="center"><img src="./assets/neurotrade-dashboard.png" width="90%" alt="NeuroTrade dashboard showing a TSLA 7-day price chart, FinBERT sentiment and an AI summary"></div>
+<div align="center"><img src="./assets/neurotrade-dashboard.png" width="80%" alt="NeuroTrade dashboard showing a TSLA 7-day price chart, FinBERT sentiment and an AI summary"></div>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neurotrade-dark.svg"><img src="./assets/neurotrade-light.svg" width="380" alt="NeuroTrade flow: ticker, data, models, summary"></picture></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/neurotrade-dark.svg"><img src="./assets/neurotrade-light.svg" width="350" alt="NeuroTrade flow: ticker, data, models, summary"></picture></div>
 
 <details>
 <summary><b>Highlights</b></summary>
@@ -92,9 +92,9 @@ A dashboard that brings recent prices and news sentiment together. Search a stoc
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=GAURAV8178&background=0A0820&border=A78BFA&border_radius=20&stroke=4C3F91&ring=F472B6&fire=FBBF24&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=F472B6&sideLabels=C4B5FD&dates=9CA3C7" width="70%" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=GAURAV8178&background=0A0820&border=A78BFA&border_radius=20&stroke=4C3F91&ring=F472B6&fire=FBBF24&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=F472B6&sideLabels=C4B5FD&dates=9CA3C7" width="80%" alt="GitHub streak" />
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="70%" alt="3D view of my GitHub contributions">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="90%" alt="3D view of my GitHub contributions">
 
 
 
