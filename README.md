@@ -57,7 +57,7 @@ Practice interviews built around your own resume. Upload it, answer tailored que
 
 <div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/mockstar-dark.svg"><img src="./assets/mockstar-light.svg" width="380" alt="MOCKSTAR flow: resume, questions, camera, scores, coach"></picture></div>
 
-### [📈 NeuroTrade AI: Stock Sentiment Dashboard](./docs/neurotrade.md)
+### [📈 NeuroTrade AI: Stock Sentiment Dashboard](https://github.com/GAURAV8178/NueroTrade-AI)
 
 A dashboard that brings recent prices and news sentiment together. Search a stock ticker to see recent prices, FinBERT sentiment from the latest headlines and a plain-English summary from Gemini.
 
