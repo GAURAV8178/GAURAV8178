@@ -92,9 +92,9 @@ A dashboard that brings recent prices and news sentiment together. Search a stoc
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=GAURAV8178&background=0A0820&border=A78BFA&border_radius=20&stroke=4C3F91&ring=F472B6&fire=FBBF24&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=F472B6&sideLabels=C4B5FD&dates=9CA3C7" width="100%" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=GAURAV8178&background=0A0820&border=A78BFA&border_radius=20&stroke=4C3F91&ring=F472B6&fire=FBBF24&currStreakNum=FFFFFF&sideNums=22D3EE&currStreakLabel=F472B6&sideLabels=C4B5FD&dates=9CA3C7" width="70%" alt="GitHub streak" />
 
-<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D view of my GitHub contributions">
+<img src="./profile-3d-contrib/profile-night-rainbow.svg" width="70%" alt="3D view of my GitHub contributions">
 
 
 
