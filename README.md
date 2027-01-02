@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/v3-hero.svg" width="100%" alt="Gaurav Upadhyay: Python, full stack and AI developer">
+<img src="./assets/v3-hero.svg" width="90%" alt="Gaurav Upadhyay: Python, full stack and AI developer">
 
 <a href="https://www.linkedin.com/in/gaurav-upadhyay504/"><img src="./assets/v3-btn-linkedin.svg" width="18%" alt="LinkedIn"></a>
 <a href="mailto:gauravu374@gmail.com"><img src="./assets/v3-btn-email.svg" width="18%" alt="Email"></a>
